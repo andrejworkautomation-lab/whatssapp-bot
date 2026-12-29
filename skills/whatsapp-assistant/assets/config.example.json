@@ -1,0 +1,37 @@
+{
+  "pairingNumber": "",
+  "selfChatOnly": true,
+  "allowedNumbers": ["421950000000"],
+  "model": "opencode/minimax-m3.1-flash-free",
+  "agentDir": "C:\\Users\\<you>\\wa-bot\\agent",
+  "opencodeCli": "",
+  "maxReplyChars": 3500,
+  "ignoreOlderThanMinutes": 15,
+  "agentTimeoutMs": 300000,
+  "replyPrefix": "",
+  "typingIndicator": true,
+  "ackAfterMs": 12000,
+  "ackText": "On it…",
+  "voiceLanguage": "",
+  "voiceTimeoutMs": 180000,
+  "timezone": "Europe/Bratislava",
+  "defaultLanguage": "en",
+  "quietHours": { "startHour": 0, "endHour": 6 },
+  "briefings": [
+    {
+      "id": "morning",
+      "time": "06:30",
+      "prompt": "MORNING BRIEFING. Max 12 short lines, WhatsApp plain text. (1) unread email that needs action, one line each, skip newsletters; (2) what actually ran on this machine overnight - read the bot log, one line per item; (3) today's calendar with local times. Never invent anything."
+    },
+    {
+      "id": "night",
+      "time": "21:30",
+      "prompt": "NIGHT BRIEFING. Max 12 short lines, WhatsApp plain text. Cover work done on this machine today: what this conversation confirmed with tool results, what ran in the background from the bot log, what is still open. Be honest if little was confirmed done."
+    }
+  ],
+  "youtubeKeyFile": "",
+  "youtubePostingAutonomous": false,
+  "startupPing": "Bot online. Send anything to test me.",
+  "recoveryText": "Back online after a restart. Anything I missed?",
+  "debugMessages": false
+}

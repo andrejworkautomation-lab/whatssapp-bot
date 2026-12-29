@@ -1,0 +1,14 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "servers": {
+      "google-workspace": {
+        "type": "local",
+        "command": ["node", "C:\\Users\\<you>\\.gws-mcp\\launcher.js"],
+        "environment": {
+          "GOOGLE_APPLICATION_CREDENTIALS": "C:\\Users\\<you>\\AppData\\Roaming\\Code\\User\\globalStorage\\mercurial.google-workspace-mcp\\credentials\\adc.json"
+        }
+      }
+    }
+  }
+}

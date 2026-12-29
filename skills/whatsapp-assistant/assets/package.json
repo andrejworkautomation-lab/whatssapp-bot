@@ -1,0 +1,18 @@
+{
+  "name": "wa-bot",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Personal WhatsApp assistant backed by OpenCode agent runs",
+  "main": "bot.mjs",
+  "scripts": {
+    "start": "node bot.mjs",
+    "qr": "node qr-server.cjs"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.3.2",
+    "@innovatorssoft/baileys": "7.4.9",
+    "audio-decode": "^2.2.3",
+    "qrcode": "^1.5.4"
+  }
+}
